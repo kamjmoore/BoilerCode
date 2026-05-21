@@ -1,0 +1,11 @@
+# Copy this file to .env and fill in your own values.
+# .env is git-ignored and never committed.
+
+# --- SQL Server (destination: engineering fact tables for Power BI) ---
+SQL_SERVER=your-sql-server-hostname
+SQL_DATABASE=your-database-name
+SQL_DRIVER=ODBC Driver 17 for SQL Server
+
+# --- MongoDB (source: raw boiler sensor telemetry) ---
+MONGO_URI=mongodb://your-mongo-host:27017/
+MONGO_DATABASE=SitesHistFull
